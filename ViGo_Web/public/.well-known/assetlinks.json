@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.onrender.vigo_saferide_live.twa",
+      "sha256_cert_fingerprints": [
+        "48:BB:B8:A6:CC:7F:11:88:10:3E:63:F0:8F:D1:12:98:8B:65:54:DD:8B:0C:34:90:E2:B1:28:95:81:F4:25:AD"
+      ]
+    }
+  }
+]

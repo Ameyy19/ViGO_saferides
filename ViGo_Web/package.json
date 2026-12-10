@@ -1,0 +1,27 @@
+{
+  "name": "vigo-command-centre",
+  "version": "1.1.0",
+  "description": "ViGo SafeRide VLTD command centre: device gateway, admin panel, live SOS audio",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "sim": "node --no-warnings tools/simulator.js",
+    "reset-admin": "node --no-warnings server/index.js --reset-admin",
+    "tunnel": "cloudflared tunnel --url http://127.0.0.1:8080"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "leaflet": "^1.9.4",
+    "qrcode": "^1.5.4",
+    "web-push": "^4.0.0",
+    "ws": "^8.18.0"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^11.7.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
